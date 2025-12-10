@@ -2,7 +2,7 @@
 ### *Computer Engineering Student | Software Developer | Database & Automation Enthusiast*
 
 📍 Mexico City, MX  
-📧 **elioth.xinastle@gmail.com**  
+📧 **ironswam@gmail.com**  
 💼 Open to opportunities in software consulting, backend development and automation.
 
 ---
